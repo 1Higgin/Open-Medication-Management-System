@@ -1,218 +1,231 @@
-# Adaptive Sensory Entrainment Platform
+# OpenDose
+
+### Modular ESP32 Medication Management Platform
+
+![Status](https://img.shields.io/badge/Status-Concept%20Development-blue)
+![Platform](https://img.shields.io/badge/Platform-ESP32-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ## Overview
 
-Adaptive Sensory Entrainment Platform is an experimental ESP32-based audiovisual system designed to explore synchronized sound, procedural visuals, text suggestion systems, and future biofeedback integration.
+**OpenDose** is an open-source ESP32-based medication management platform designed to improve medication adherence while remaining simple, modular, and affordable.
 
-The project combines:
+Unlike many commercial products that mechanically dispense medication, OpenDose focuses on **monitoring, reminders, compliance logging, and expandability**. It can operate as a standalone reminder device or integrate with standard pill organisers using interchangeable sensing methods.
 
-- Procedural visual effects
-- Dynamic text rendering
-- Audio synchronization
-- Sensory pacing
-- Modular session scripting
-- Future physiological feedback systems
-
-The platform is intended as a programmable sensory environment rather than a traditional “hypnosis device.”
+The goal is to create a reusable electronic platform rather than a disposable smart pill box.
 
 ---
 
-# Core Idea
+## Project Goals
 
-The system creates immersive audiovisual states using:
-
-- Rhythmic motion
-- Visual fixation
-- Timed audio
-- Dynamic typography
-- Gradual sensory transitions
-- Optional biofeedback response
-
-The long-term goal is to build a responsive closed-loop sensory engine capable of adapting to user physiology and interaction.
+* Simple and reliable medication reminders
+* Record medication compliance
+* Modular hardware architecture
+* Long battery life
+* Offline-first operation
+* Open-source hardware and software
+* Easy to customise
+* Suitable for future expansion
 
 ---
 
-# Planned Features
+## Planned Features
 
-## Visual Engine
+### Core Features
 
-Procedural real-time visuals including:
+* ESP32-based controller
+* Small colour display
+* Simple user interface
+* Medication reminders
+* Audible, visual and vibration alerts
+* Local data storage
+* Rechargeable battery
+* USB-C charging
 
-- Rotating spirals
-- Infinite tunnels
-- Particle systems
-- Oscillating patterns
-- Ambient gradients
-- Recursive effects
-- Radial pulses
-- Fractal-inspired motion
+### Monitoring
 
----
+* Manual dose confirmation
+* Lid-open detection
+* Missed dose detection
+* Daily, weekly and monthly compliance statistics
+* Medication history
 
-## Text Suggestion System
+### Connectivity (Optional)
 
-Dynamic on-screen words and phrases with effects such as:
-
-- Flashing
-- Fading
-- Pulsing
-- Zooming
-- Morphing
-- Distortion
-- Chromatic shifting
-- Perspective warping
-
-Example phrases:
-
-- SLEEP
-- CALM
-- DEEPER
-- FOCUS
-- DRIFT
+* Bluetooth LE
+* Wi-Fi
+* Home Assistant integration
+* CSV data export
+* Firmware updates
 
 ---
 
-## Audio System
+## Sensor Options Under Investigation
 
-Planned support for:
+OpenDose is designed to support multiple sensing technologies.
 
-- MP3 playback
-- Ambient music
-- Voice guidance
-- Breath pacing
-- Rhythmic synchronization
-- Layered soundscapes
+* Push-button confirmation
+* Reed switch + magnet
+* Hall-effect sensor
+* Microswitch
+* Optical interrupter
+* Infrared beam
+* Capacitive sensing
+* Load-cell (weight detection)
+* Accelerometer
+* Time-of-Flight proximity sensing
+* Camera-based pill recognition
+* RFID
+* NFC
 
----
+Each method will be evaluated for:
 
-## Synchronization Engine
-
-Visuals, text, and audio will operate together as synchronized sensory sequences.
-
-Example:
-
-- Visual pulse slows
-- Audio cadence deepens
-- Text fades gradually
-- Brightness reduces
-- Motion complexity decreases
-
----
-
-# Biofeedback (Future Direction)
-
-Future versions may include adaptive response systems using:
-
-- Breathing sensors
-- Heart rate sensors
-- Motion detection
-- Galvanic skin response
-
-The goal is to create a dynamic feedback loop between user physiology and audiovisual output.
+* Cost
+* Accuracy
+* Reliability
+* Power consumption
+* Ease of manufacture
 
 ---
 
-# Hardware Direction
+## Planned Hardware
 
-Planned hardware includes:
+### Microcontrollers
 
-- ESP32-S3
-- TFT LCD display
-- I2S audio amplifier
-- Speaker/headphone output
-- MicroSD storage
-- Optional LED systems
-- Optional biofeedback sensors
+* ESP32-C3
+* ESP32-C6
+* ESP32-S3
 
----
+### Displays
 
-# Software Architecture
+* IPS TFT
+* OLED
+* AMOLED
+* E-paper
 
-Planned modular structure:
+### Other Hardware
 
-- Rendering engine
-- Audio engine
-- Timeline sequencer
-- Session manager
-- UI system
-- Biofeedback module
-
----
-
-# Design Philosophy
-
-The project focuses on:
-
-- Rhythmic simplicity
-- Progressive immersion
-- Minimal interface clutter
-- Procedural generation
-- Adaptive pacing
-- Sensory coherence
-
-The intention is not chaotic stimulation, but gradual attentional narrowing and immersive audiovisual flow.
+* RTC
+* RGB status LED
+* Piezo buzzer
+* Vibration motor
+* LiPo battery
+* USB-C charging
+* Optional microSD storage
 
 ---
 
-# Potential Modes
+## Repository Structure
 
-- Sleep
-- Meditation
-- Focus
-- Ambient visualizer
-- Breath synchronization
-- Deep relaxation
-- Experimental sensory art
-
----
-
-# Safety Notes
-
-This project should avoid:
-
-- Excessive strobing
-- Seizure-risk flicker frequencies
-- Medical claims
-- “Mind control” claims
-- Pseudoscientific marketing
-
-The system is intended as an experimental audiovisual and biofeedback platform.
-
----
-
-# Project Status
-
-Concept / Research Phase
-
-No stable hardware or firmware release yet.
-
----
-
-# License
-
-TBD
+```text
+OpenDose/
+│
+├── docs/
+│   ├── Engineering Notebook
+│   ├── Design Documents
+│   ├── Hardware Notes
+│   └── Research
+│
+├── firmware/
+│   ├── Prototype
+│   ├── Stable
+│   └── Experimental
+│
+├── hardware/
+│   ├── Schematics
+│   ├── PCB
+│   └── Bill of Materials
+│
+├── enclosure/
+│   ├── STL
+│   ├── STEP
+│   └── CAD
+│
+├── images/
+│
+├── LICENSE
+│
+└── README.md
+```
 
 ---
 
-# Future Goals
+## Development Roadmap
 
-- Real-time bioadaptive visuals
-- AI-generated session scripting
-- Bluetooth/mobile control
-- Reactive music systems
-- Generative audiovisual environments
-- Multi-device synchronization
+### Phase 1
+
+* Basic reminder device
+* Display
+* Single button
+* Local logging
+
+### Phase 2
+
+* Lid sensing
+* Statistics
+* Better user interface
+
+### Phase 3
+
+* Bluetooth
+* Phone synchronisation
+* Home Assistant integration
+
+### Phase 4
+
+* Modular sensor support
+* Companion application
+* Advanced reporting
+
+### Phase 5
+
+* AI-assisted pill recognition
+* Multi-user support
+* Caregiver features
 
 ---
 
-# Vision
+## Design Philosophy
 
-A programmable sensory platform exploring the interaction between:
+OpenDose is designed around a few key principles:
 
-- Rhythm
-- Motion
-- Sound
-- Attention
-- Physiology
-- Procedural media
-- Human-machine feedback systems
+* Simplicity over unnecessary complexity.
+* Reliability before features.
+* Low power consumption.
+* Modular hardware.
+* User privacy by default.
+* Reusable electronics.
+* Compatibility with standard medication organisers whenever possible.
+
+---
+
+## Current Status
+
+This project is currently in the concept and design stage.
+
+Research is ongoing into:
+
+* Hardware selection
+* Sensor technologies
+* User interface
+* Power optimisation
+* Mechanical design
+* Firmware architecture
+
+---
+
+## License
+
+This project is intended to be released under the MIT License unless future requirements suggest a different open-source licence.
+
+---
+
+## Contributions
+
+Suggestions, testing, hardware ideas, firmware improvements and documentation contributions are welcome.
+
+---
+
+## Disclaimer
+
+OpenDose is intended as a medication reminder and monitoring platform. It is **not** a medical device and should not be relied upon as the sole means of ensuring medication is taken correctly. Users should always follow the advice of qualified healthcare professionals.
